@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+pymongo>=4.10,<5
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+PyJWT[crypto]>=2.10,<3
+passlib[argon2]>=1.7,<2
+python-multipart>=0.0.20,<1
+mcp>=1.26,<2
+httpx>=0.28,<1
+sse-starlette>=2.2,<3
+
+pytest>=9.0.3,<10
+pytest-asyncio>=1.0,<2
+mongomock>=4.3,<5
+email-validator>=2.2,<3
+
